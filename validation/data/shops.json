@@ -1,0 +1,147 @@
+{
+  "_comment": "PLACEHOLDER DATA — replace with real curated shops before launch. See validation/README.md for how to add shops.",
+  "meta": {
+    "city": "Paris",
+    "country": "France",
+    "center": { "lat": 48.8566, "lng": 2.3522 },
+    "pilot_bbox": {
+      "north": 48.902,
+      "south": 48.815,
+      "east": 2.415,
+      "west": 2.224
+    },
+    "last_updated": "2026-05-15",
+    "version": "0.0.1"
+  },
+  "shops": [
+    {
+      "id": "placeholder-001",
+      "name": "La Recharge Vrac",
+      "address": "12 Rue de Bretagne, 75003 Paris",
+      "lat": 48.8629,
+      "lng": 2.3598,
+      "website": null,
+      "opening_hours": "Lun–Sam 10h–19h",
+      "aggregate_score": 9.2,
+      "trust_level": "editorial",
+      "categories": [
+        {
+          "slug": "dry_goods",
+          "label": "Dry goods & bulk",
+          "materials": ["bulk_no_packaging"],
+          "score": 10.0,
+          "notes": "Fully vrac — bring your own container"
+        },
+        {
+          "slug": "cleaning",
+          "label": "Cleaning products",
+          "materials": ["glass_reusable"],
+          "score": 9.0,
+          "notes": "Refillable glass bottles"
+        },
+        {
+          "slug": "personal_care",
+          "label": "Personal care",
+          "materials": ["glass_reusable", "paper_cardboard"],
+          "score": 8.5,
+          "notes": "Solid shampoo bars, glass jars"
+        }
+      ]
+    },
+    {
+      "id": "placeholder-002",
+      "name": "Épicerie Verte Nation",
+      "address": "47 Avenue du Trône, 75011 Paris",
+      "lat": 48.8487,
+      "lng": 2.3946,
+      "website": null,
+      "opening_hours": "Mar–Sam 9h–20h, Dim 9h–13h",
+      "aggregate_score": 7.4,
+      "trust_level": "editorial",
+      "categories": [
+        {
+          "slug": "fresh_produce",
+          "label": "Fresh produce",
+          "materials": ["paper_cardboard", "bulk_no_packaging"],
+          "score": 8.0,
+          "notes": "Paper bags, loose vegetables available"
+        },
+        {
+          "slug": "dairy",
+          "label": "Dairy & eggs",
+          "materials": ["glass_reusable"],
+          "score": 9.0,
+          "notes": "Returnable glass milk bottles"
+        },
+        {
+          "slug": "beverages",
+          "label": "Beverages",
+          "materials": ["glass_reusable", "aluminium"],
+          "score": 8.0,
+          "notes": "Glass bottles, aluminium cans"
+        },
+        {
+          "slug": "takeaway",
+          "label": "Prepared meals",
+          "materials": ["conventional_plastic"],
+          "score": 2.0,
+          "notes": "Plastic trays — improvement expected"
+        }
+      ]
+    },
+    {
+      "id": "placeholder-003",
+      "name": "Snack du Canal",
+      "address": "23 Quai de Valmy, 75010 Paris",
+      "lat": 48.8695,
+      "lng": 2.3634,
+      "website": null,
+      "opening_hours": "Lun–Dim 11h–22h",
+      "aggregate_score": 4.8,
+      "trust_level": "editorial",
+      "categories": [
+        {
+          "slug": "takeaway",
+          "label": "Take-away meals",
+          "materials": ["aluminium", "bioplastic"],
+          "score": 6.0,
+          "notes": "Aluminium containers, compostable cutlery"
+        },
+        {
+          "slug": "beverages",
+          "label": "Beverages",
+          "materials": ["conventional_plastic", "aluminium"],
+          "score": 3.0,
+          "notes": "Plastic cups for cold drinks"
+        }
+      ]
+    },
+    {
+      "id": "placeholder-004",
+      "name": "Supérette du Quartier",
+      "address": "8 Rue de la Roquette, 75011 Paris",
+      "lat": 48.8542,
+      "lng": 2.3769,
+      "website": null,
+      "opening_hours": "Lun–Sam 8h–21h, Dim 9h–13h",
+      "aggregate_score": 1.8,
+      "trust_level": "editorial",
+      "categories": [
+        {
+          "slug": "fresh_produce",
+          "label": "Fresh produce",
+          "materials": ["single_use_plastic"],
+          "score": 0.0,
+          "notes": "Pre-packaged in plastic film"
+        },
+        {
+          "slug": "dry_goods",
+          "label": "Dry goods",
+          "materials": ["conventional_plastic", "recycled_plastic"],
+          "score": 3.0,
+          "notes": "Mixed plastic packaging"
+        }
+      ]
+    }
+  ]
+}

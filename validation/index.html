@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoMark Paris — Commerces eco-responsables</title>
+  <meta name="description" content="Trouvez les commerces qui font attention à leurs emballages — par catégorie de produit, près de chez vous." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="EcoMark — Commerces eco-responsables à Paris" />
+  <meta property="og:description" content="Carte des commerces notés selon l'eco-responsabilité de leurs emballages." />
+  <meta property="og:type" content="website" />
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <!-- Leaflet.MarkerCluster CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
+    crossorigin=""
+  />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"
+    crossorigin=""
+  />
+
+  <!-- App styles -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Plausible Analytics — uncomment and configure once you have an instance
+  <script defer data-domain="ecomark.app" src="https://plausible.yourhost.com/js/script.js"></script>
+  -->
+</head>
+<body>
+  <div id="app">
+
+    <!-- Header -->
+    <header id="header">
+      <div class="logo" aria-hidden="true">EM</div>
+      <h1>EcoMark</h1>
+      <span class="tagline">Commerces eco-responsables à Paris</span>
+      <span class="placeholder-badge">⚠ Données pilotes</span>
+    </header>
+
+    <!-- Map -->
+    <div id="map-container">
+      <div id="map" role="application" aria-label="Carte des commerces EcoMark"></div>
+
+      <!-- Empty-area banner (shown when no shops are visible in viewport) -->
+      <div id="empty-banner" role="status" aria-live="polite">
+        Aucun commerce EcoMark dans cette zone.
+        EcoMark est en phase pilote à Paris.
+        <a id="pilot-link" role="button" tabindex="0">Voir la zone pilote →</a>
+      </div>
+
+      <!-- Shop count (mobile only) -->
+      <div id="count-bar" aria-live="polite"></div>
+    </div>
+
+  </div>
+
+  <!-- Leaflet JS -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV/XN/WPeE="
+    crossorigin=""
+  ></script>
+  <!-- Leaflet.MarkerCluster JS -->
+  <script
+    src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"
+    crossorigin=""
+  ></script>
+
+  <!-- App JS -->
+  <script src="js/map.js"></script>
+</body>
+</html>
